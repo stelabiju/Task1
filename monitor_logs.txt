@@ -1,0 +1,180 @@
+List of S3 buckets
+List of ec2 instanceID
+"i-0f51142ec0ac3238b"
+"i-0e41619d6fbd7b2a8"
+PublicIP
+null
+"13.233.190.40"
+MAC Address
+"02:bf:38:ee:a2:5b"
+"02:62:7c:7e:b0:b9"
+List of lambda function
+{
+    "Functions": []
+}
+List of IAM Users
+{
+    "Users": []
+}
+CPU Usage
+
+%Cpu(s):  0.0 us,  4.5 sy,  0.0 ni, 95.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+Memory Usage
+
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       373Mi       138Mi       2.8Mi       508Mi       535Mi
+Swap:             0B          0B          0B
+
+Disk Usage
+
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        6.7G  2.2G  4.5G  32% /
+tmpfs            455M     0  455M   0% /dev/shm
+tmpfs            182M  948K  181M   1% /run
+efivarfs         128K  3.1K  120K   3% /sys/firmware/efi/efivars
+tmpfs            455M     0  455M   0% /tmp
+none             1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none             1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p13  989M   96M  826M  11% /boot
+/dev/nvme0n1p15  105M  6.3M   99M   7% /boot/efi
+none             1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none             1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+none             1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyS0.service
+tmpfs             91M  8.0K   91M   1% /run/user/1000
+
+List of S3 buckets
+List of ec2 instanceID
+"i-0f51142ec0ac3238b"
+"i-0e41619d6fbd7b2a8"
+PublicIP
+null
+"13.233.190.40"
+MAC Address
+"02:bf:38:ee:a2:5b"
+"02:62:7c:7e:b0:b9"
+List of lambda function
+{
+    "Functions": []
+}
+List of IAM Users
+{
+    "Users": []
+}
+CPU Usage
+
+%Cpu(s):  4.5 us,  0.0 sy,  0.0 ni, 95.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+Memory Usage
+
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       358Mi       153Mi       2.8Mi       508Mi       550Mi
+Swap:             0B          0B          0B
+
+Disk Usage
+
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        6.7G  2.2G  4.5G  32% /
+tmpfs            455M     0  455M   0% /dev/shm
+tmpfs            182M  948K  181M   1% /run
+efivarfs         128K  3.1K  120K   3% /sys/firmware/efi/efivars
+tmpfs            455M     0  455M   0% /tmp
+none             1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none             1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p13  989M   96M  826M  11% /boot
+/dev/nvme0n1p15  105M  6.3M   99M   7% /boot/efi
+none             1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none             1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+none             1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyS0.service
+tmpfs             91M  8.0K   91M   1% /run/user/1000
+
+List of S3 buckets
+List of ec2 instanceID
+"i-0f51142ec0ac3238b"
+"i-0e41619d6fbd7b2a8"
+PublicIP
+null
+"13.233.190.40"
+MAC Address
+"02:bf:38:ee:a2:5b"
+"02:62:7c:7e:b0:b9"
+List of lambda function
+{
+    "Functions": []
+}
+List of IAM Users
+{
+    "Users": []
+}
+CPU Usage
+
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+Memory Usage
+
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       377Mi       133Mi       2.8Mi       510Mi       531Mi
+Swap:             0B          0B          0B
+
+Disk Usage
+
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        6.7G  2.2G  4.5G  32% /
+tmpfs            455M     0  455M   0% /dev/shm
+tmpfs            182M  948K  181M   1% /run
+efivarfs         128K  3.1K  120K   3% /sys/firmware/efi/efivars
+tmpfs            455M     0  455M   0% /tmp
+none             1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none             1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p13  989M   96M  826M  11% /boot
+/dev/nvme0n1p15  105M  6.3M   99M   7% /boot/efi
+none             1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none             1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+none             1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyS0.service
+tmpfs             91M  8.0K   91M   1% /run/user/1000
+
+List of S3 buckets
+List of ec2 instanceID
+"i-0f51142ec0ac3238b"
+"i-0e41619d6fbd7b2a8"
+PublicIP
+null
+"13.233.190.40"
+MAC Address
+"02:bf:38:ee:a2:5b"
+"02:62:7c:7e:b0:b9"
+List of lambda function
+{
+    "Functions": []
+}
+List of IAM Users
+{
+    "Users": []
+}
+CPU Usage
+
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+Memory Usage
+
+               total        used        free      shared  buff/cache   available
+Mem:           908Mi       374Mi       136Mi       2.8Mi       510Mi       534Mi
+Swap:             0B          0B          0B
+
+Disk Usage
+
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        6.7G  2.2G  4.5G  32% /
+tmpfs            455M     0  455M   0% /dev/shm
+tmpfs            182M  948K  181M   1% /run
+efivarfs         128K  3.1K  120K   3% /sys/firmware/efi/efivars
+tmpfs            455M     0  455M   0% /tmp
+none             1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none             1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p13  989M   96M  826M  11% /boot
+/dev/nvme0n1p15  105M  6.3M   99M   7% /boot/efi
+none             1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none             1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+none             1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyS0.service
+tmpfs             91M  8.0K   91M   1% /run/user/1000
+
